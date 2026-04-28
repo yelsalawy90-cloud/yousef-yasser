@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>المتجر | كل الأحذية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="main-header"></header>
+    <section class="container">
+        <h1>جميع المنتجات</h1>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="1.jpeg" alt="Nike Air Max" width="250" height="250">
+                <P><strong>Nike Air Max</strong></P>
+                <p class="price"> 1500 ج.م</p>
+                <button class=" add-to-cart btn">أضف إلى السلة</button>
+                <a href="product-details.html?id=1">
+    <button>تفاصيل</button>
+    <select><option>اختر المقاس</option><option>42</option><option>43</option></select>
+</a>
+            </div>
+            <div class="product-card">
+                <img src="2.jpeg" alt="Adidas Ultraboost" width="250" height="250">
+                <P><strong>كوتشي فلات بيزك جلد للرجال</strong></P>
+                <p class="price"> 1000 ج.م</p>
+                <button class=" add-to-cart btn">أضف إلى السلة</button>
+                <a href="product-details.html?id=2">
+    <button>تفاصيل</button>
+     <select><option>اختر المقاس</option><option>41</option><option>42</option><option>43</option><option>44</option></select>
+</a>
+            </div>
+            <div class="product-card">
+                <img src="6.jpeg" alt="Puma RS-X" width="250" height="250">
+                <P><strong>كوتشي رجالي شمواه</strong></P>
+                <p class="price"> 1200 ج.م</p>
+                <button class=" add-to-cart btn">أضف إلى السلة</button>
+                <a href="product-details.html?id=3">
+    <button>تفاصيل</button>
+         <select><option>اختر المقاس</option><option>40</option><option>41</option><option>42</option><option>43</option></select>
+</a>
+            </div>
+            
+            <div class="product-card">
+                <img src="3.jpeg" alt="Reebok Classic" width="250" height="250">
+                <P><strong>كوتشي اير جوردن 4</strong></P>
+                <p class="price"> 1100 ج.م</p>
+                <button class=" add-to-cart btn">أضف إلى السلة</button>
+                <a href="product-details.html?id=4">
+    <button>تفاصيل</button>
+        <select><option>اختر المقاس</option><option>40</option><option>41</option><option>42</option><option>43</option><option>44</option></select>
+    
+</a>
+            </div>
+            <div class="product-card">
+                <img src="4.jpeg" width="250" height="250">
+                <P><strong>new balance 990</strong></P>
+                <p class="price"> 1300 ج.م</p>
+                <button class=" add-to-cart btn">أضف إلى السلة</button>
+                <a href="product-details.html?id=5">
+    <button>تفاصيل</button>
+    <select><option>اختر المقاس</option><option>40</option><option>41</option><option>42</option><option>43</option><option>44</option></select>
+    
+</a>
+            </div>
+            <div class="product-card">
+                <img src="5.jpeg" alt="alexander mcqueen" width="250" height="250">
+                <P><strong>كوتشي رجالي الكسندر</strong></P>
+                <p class="price"> 1400 ج.م</p>
+                <button class=" add-to-cart btn">أضف إلى السلة</button>
+                <a href="product-details.html?id=6">
+    <button>تفاصيل</button>
+    <select><option>اختر المقاس</option><option>40</option><option>41</option><option>42</option><option>43</option><option>44</option></select>
+    
+</a>
+            </div>
+            </div>
+    </section>
+    <footer id="main-footer"></footer>
+    <script src="script.js"></script>
+let cart = [];
+
+document.querySelectorAll(".add-to-cart").forEach((button) => {
+  button.addEventListener("click", function () {
+    
+    let productCard = this.parentElement;
+    let productName = productCard.querySelector("strong").innerText;
+    let price = productCard.querySelector(".price").innerText;
+
+    let product = {
+      name: productName,
+      price: price
+    };
+
+    cart.push(product);
+
+    alert(productName + " تم إضافته إلى السلة 🛒");
+
+    console.log(cart); // عشان تشوف السلة في الكونسول
+  });
+});
+</script>
+
+
+
+</body>
+</html>
